@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.sqlite3
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+*.log
+
+# Local runtime data
+*.db
+*.db-journal
+backend/logs/
+Install-ContainerHost.err
